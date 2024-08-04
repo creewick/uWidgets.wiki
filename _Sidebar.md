@@ -1,2 +1,3 @@
 - ### [Home](https://github.com/creewick/uWidgets/wiki)
+- ### [Creating Widgets](https://github.com/creewick/uWidgets/wiki/Creating_Widgets)
 - ### [API](https://github.com/creewick/uWidgets/wiki/API)
