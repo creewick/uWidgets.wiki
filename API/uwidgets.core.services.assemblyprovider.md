@@ -6,8 +6,8 @@ Namespace: uWidgets.Core.Services
 public class AssemblyProvider : uWidgets.Core.Interfaces.IAssemblyProvider
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [AssemblyProvider](./uwidgets/core/services/assemblyprovider)<br>
-Implements [IAssemblyProvider](./uwidgets/core/interfaces/iassemblyprovider)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [AssemblyProvider](./uwidgets.core.services.assemblyprovider)<br>
+Implements [IAssemblyProvider](./uwidgets.core.interfaces.iassemblyprovider)<br>
 Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [NullableAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullableattribute)
 
 ## Constructors

@@ -6,8 +6,8 @@ Namespace: uWidgets.Core.Services
 public class WidgetLayoutProvider : uWidgets.Core.Interfaces.IWidgetLayoutProvider, uWidgets.Core.Interfaces.IDataProvider`1[[uWidgets.Core.Models.WidgetLayout, uWidgets.Core, Version=0.3.2.0, Culture=neutral, PublicKeyToken=null]]
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [WidgetLayoutProvider](./uwidgets/core/services/widgetlayoutprovider)<br>
-Implements [IWidgetLayoutProvider](./uwidgets/core/interfaces/iwidgetlayoutprovider), [IDataProvider&lt;WidgetLayout&gt;](./uwidgets/core/interfaces/idataprovider-1)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [WidgetLayoutProvider](./uwidgets.core.services.widgetlayoutprovider)<br>
+Implements [IWidgetLayoutProvider](./uwidgets.core.interfaces.iwidgetlayoutprovider), [IDataProvider&lt;WidgetLayout&gt;](./uwidgets.core.interfaces.idataprovider-1)<br>
 Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [NullableAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullableattribute)
 
 ## Constructors
@@ -20,9 +20,9 @@ public WidgetLayoutProvider(ILayoutProvider layoutProvider, WidgetLayout widgetL
 
 #### Parameters
 
-`layoutProvider` [ILayoutProvider](./uwidgets/core/interfaces/ilayoutprovider)<br>
+`layoutProvider` [ILayoutProvider](./uwidgets.core.interfaces.ilayoutprovider)<br>
 
-`widgetLayout` [WidgetLayout](./uwidgets/core/models/widgetlayout)<br>
+`widgetLayout` [WidgetLayout](./uwidgets.core.models.widgetlayout)<br>
 
 ## Methods
 
@@ -34,7 +34,7 @@ public WidgetLayout Get()
 
 #### Returns
 
-[WidgetLayout](./uwidgets/core/models/widgetlayout)<br>
+[WidgetLayout](./uwidgets.core.models.widgetlayout)<br>
 
 ### **Save(WidgetLayout)**
 
@@ -44,7 +44,7 @@ public void Save(WidgetLayout data)
 
 #### Parameters
 
-`data` [WidgetLayout](./uwidgets/core/models/widgetlayout)<br>
+`data` [WidgetLayout](./uwidgets.core.models.widgetlayout)<br>
 
 ### **Remove()**
 

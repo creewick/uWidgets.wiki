@@ -48,7 +48,7 @@ TWindow Add(WidgetLayout widgetLayout)
 
 #### Parameters
 
-`widgetLayout` [WidgetLayout](./uwidgets/core/models/widgetlayout)<br>
+`widgetLayout` [WidgetLayout](./uwidgets.core.models.widgetlayout)<br>
 
 #### Returns
 

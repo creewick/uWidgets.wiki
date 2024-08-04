@@ -6,7 +6,7 @@ Namespace: uWidgets.Core.Models
 public class Region : System.IEquatable`1[[uWidgets.Core.Models.Region, uWidgets.Core, Version=0.3.2.0, Culture=neutral, PublicKeyToken=null]]
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Region](./uwidgets/core/models/region)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Region](./uwidgets.core.models.region)<br>
 Implements [IEquatable&lt;Region&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.iequatable-1)<br>
 Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [NullableAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullableattribute)
 
@@ -52,7 +52,7 @@ protected Region(Region original)
 
 #### Parameters
 
-`original` [Region](./uwidgets/core/models/region)<br>
+`original` [Region](./uwidgets.core.models.region)<br>
 
 ## Methods
 
@@ -112,7 +112,7 @@ public bool Equals(Region other)
 
 #### Parameters
 
-`other` [Region](./uwidgets/core/models/region)<br>
+`other` [Region](./uwidgets.core.models.region)<br>
 
 #### Returns
 
@@ -126,7 +126,7 @@ public Region <Clone>$()
 
 #### Returns
 
-[Region](./uwidgets/core/models/region)<br>
+[Region](./uwidgets.core.models.region)<br>
 
 ### **Deconstruct(String&)**
 

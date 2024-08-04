@@ -6,7 +6,7 @@ Namespace: uWidgets.Core.Models
 public class Layout : System.IEquatable`1[[uWidgets.Core.Models.Layout, uWidgets.Core, Version=0.3.2.0, Culture=neutral, PublicKeyToken=null]]
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Layout](./uwidgets/core/models/layout)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Layout](./uwidgets.core.models.layout)<br>
 Implements [IEquatable&lt;Layout&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.iequatable-1)<br>
 Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [NullableAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullableattribute)
 
@@ -88,7 +88,7 @@ protected Layout(Layout original)
 
 #### Parameters
 
-`original` [Layout](./uwidgets/core/models/layout)<br>
+`original` [Layout](./uwidgets.core.models.layout)<br>
 
 ## Methods
 
@@ -148,7 +148,7 @@ public bool Equals(Layout other)
 
 #### Parameters
 
-`other` [Layout](./uwidgets/core/models/layout)<br>
+`other` [Layout](./uwidgets.core.models.layout)<br>
 
 #### Returns
 
@@ -162,7 +162,7 @@ public Layout <Clone>$()
 
 #### Returns
 
-[Layout](./uwidgets/core/models/layout)<br>
+[Layout](./uwidgets.core.models.layout)<br>
 
 ### **Deconstruct(Boolean&, Boolean&, Boolean&, Boolean&)**
 
