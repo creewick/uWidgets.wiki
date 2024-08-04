@@ -6,7 +6,7 @@ Namespace: uWidgets.Core.Models
 public class Theme : System.IEquatable`1[[uWidgets.Core.Models.Theme, uWidgets.Core, Version=0.3.2.0, Culture=neutral, PublicKeyToken=null]]
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Theme](uwidgets.core.models.theme)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Theme](./uwidgets/core/models/theme)<br>
 Implements [IEquatable&lt;Theme&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.iequatable-1)<br>
 Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [NullableAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullableattribute)
 
@@ -88,7 +88,7 @@ protected Theme(Theme original)
 
 #### Parameters
 
-`original` [Theme](uwidgets.core.models.theme)<br>
+`original` [Theme](./uwidgets/core/models/theme)<br>
 
 ## Methods
 
@@ -148,7 +148,7 @@ public bool Equals(Theme other)
 
 #### Parameters
 
-`other` [Theme](uwidgets.core.models.theme)<br>
+`other` [Theme](./uwidgets/core/models/theme)<br>
 
 #### Returns
 
@@ -162,7 +162,7 @@ public Theme <Clone>$()
 
 #### Returns
 
-[Theme](uwidgets.core.models.theme)<br>
+[Theme](./uwidgets/core/models/theme)<br>
 
 ### **Deconstruct(Nullable`1&, String&, Boolean&, Boolean&)**
 

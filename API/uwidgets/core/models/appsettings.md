@@ -6,7 +6,7 @@ Namespace: uWidgets.Core.Models
 public class AppSettings : System.IEquatable`1[[uWidgets.Core.Models.AppSettings, uWidgets.Core, Version=0.3.2.0, Culture=neutral, PublicKeyToken=null]]
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [AppSettings](uwidgets.core.models.appsettings)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [AppSettings](./uwidgets/core/models/appsettings)<br>
 Implements [IEquatable&lt;AppSettings&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.iequatable-1)<br>
 Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [NullableAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullableattribute)
 
@@ -30,7 +30,7 @@ public Theme Theme { get; set; }
 
 #### Property Value
 
-[Theme](uwidgets.core.models.theme)<br>
+[Theme](./uwidgets/core/models/theme)<br>
 
 ### **Layout**
 
@@ -40,7 +40,7 @@ public Layout Layout { get; set; }
 
 #### Property Value
 
-[Layout](uwidgets.core.models.layout)<br>
+[Layout](./uwidgets/core/models/layout)<br>
 
 ### **Dimensions**
 
@@ -50,7 +50,7 @@ public Dimensions Dimensions { get; set; }
 
 #### Property Value
 
-[Dimensions](uwidgets.core.models.dimensions)<br>
+[Dimensions](./uwidgets/core/models/dimensions)<br>
 
 ### **Region**
 
@@ -60,7 +60,7 @@ public Region Region { get; set; }
 
 #### Property Value
 
-[Region](uwidgets.core.models.region)<br>
+[Region](./uwidgets/core/models/region)<br>
 
 ### **RunOnStartup**
 
@@ -92,13 +92,13 @@ public AppSettings(Theme Theme, Layout Layout, Dimensions Dimensions, Region Reg
 
 #### Parameters
 
-`Theme` [Theme](uwidgets.core.models.theme)<br>
+`Theme` [Theme](./uwidgets/core/models/theme)<br>
 
-`Layout` [Layout](uwidgets.core.models.layout)<br>
+`Layout` [Layout](./uwidgets/core/models/layout)<br>
 
-`Dimensions` [Dimensions](uwidgets.core.models.dimensions)<br>
+`Dimensions` [Dimensions](./uwidgets/core/models/dimensions)<br>
 
-`Region` [Region](uwidgets.core.models.region)<br>
+`Region` [Region](./uwidgets/core/models/region)<br>
 
 `RunOnStartup` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
 
@@ -112,7 +112,7 @@ protected AppSettings(AppSettings original)
 
 #### Parameters
 
-`original` [AppSettings](uwidgets.core.models.appsettings)<br>
+`original` [AppSettings](./uwidgets/core/models/appsettings)<br>
 
 ## Methods
 
@@ -172,7 +172,7 @@ public bool Equals(AppSettings other)
 
 #### Parameters
 
-`other` [AppSettings](uwidgets.core.models.appsettings)<br>
+`other` [AppSettings](./uwidgets/core/models/appsettings)<br>
 
 #### Returns
 
@@ -186,7 +186,7 @@ public AppSettings <Clone>$()
 
 #### Returns
 
-[AppSettings](uwidgets.core.models.appsettings)<br>
+[AppSettings](./uwidgets/core/models/appsettings)<br>
 
 ### **Deconstruct(Theme&, Layout&, Dimensions&, Region&, Boolean&, String&)**
 
@@ -196,13 +196,13 @@ public void Deconstruct(Theme& Theme, Layout& Layout, Dimensions& Dimensions, Re
 
 #### Parameters
 
-`Theme` [Theme&](uwidgets.core.models.theme&)<br>
+`Theme` [Theme&](./uwidgets/core/models/theme&)<br>
 
-`Layout` [Layout&](uwidgets.core.models.layout&)<br>
+`Layout` [Layout&](./uwidgets/core/models/layout&)<br>
 
-`Dimensions` [Dimensions&](uwidgets.core.models.dimensions&)<br>
+`Dimensions` [Dimensions&](./uwidgets/core/models/dimensions&)<br>
 
-`Region` [Region&](uwidgets.core.models.region&)<br>
+`Region` [Region&](./uwidgets/core/models/region&)<br>
 
 `RunOnStartup` [Boolean&](https://docs.microsoft.com/en-us/dotnet/api/system.boolean&)<br>
 

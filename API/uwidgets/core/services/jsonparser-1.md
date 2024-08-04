@@ -10,7 +10,7 @@ public class JsonParser<T> :
 
 `T`<br>
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [JsonParser&lt;T&gt;](uwidgets.core.services.jsonparser-1)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [JsonParser&lt;T&gt;](./uwidgets/core/services/jsonparser-1)<br>
 Implements IDataProvider&lt;T&gt;<br>
 Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [NullableAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullableattribute)
 

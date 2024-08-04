@@ -18,4 +18,4 @@ void Apply(Theme theme)
 
 #### Parameters
 
-`theme` [Theme](uwidgets.core.models.theme)<br>
+`theme` [Theme](./uwidgets/core/models/theme)<br>

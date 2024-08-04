@@ -6,7 +6,7 @@ Namespace: uWidgets.Core.Models
 public class Dimensions : System.IEquatable`1[[uWidgets.Core.Models.Dimensions, uWidgets.Core, Version=0.3.2.0, Culture=neutral, PublicKeyToken=null]]
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Dimensions](uwidgets.core.models.dimensions)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Dimensions](./uwidgets/core/models/dimensions)<br>
 Implements [IEquatable&lt;Dimensions&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.iequatable-1)<br>
 Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [NullableAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullableattribute)
 
@@ -76,7 +76,7 @@ protected Dimensions(Dimensions original)
 
 #### Parameters
 
-`original` [Dimensions](uwidgets.core.models.dimensions)<br>
+`original` [Dimensions](./uwidgets/core/models/dimensions)<br>
 
 ## Methods
 
@@ -136,7 +136,7 @@ public bool Equals(Dimensions other)
 
 #### Parameters
 
-`other` [Dimensions](uwidgets.core.models.dimensions)<br>
+`other` [Dimensions](./uwidgets/core/models/dimensions)<br>
 
 #### Returns
 
@@ -150,7 +150,7 @@ public Dimensions <Clone>$()
 
 #### Returns
 
-[Dimensions](uwidgets.core.models.dimensions)<br>
+[Dimensions](./uwidgets/core/models/dimensions)<br>
 
 ### **Deconstruct(Int32&, Int32&, Int32&)**
 

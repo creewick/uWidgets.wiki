@@ -8,4 +8,4 @@ Test
 public interface IAppSettingsProvider : IDataProvider`1
 ```
 
-Implements [IDataProvider&lt;AppSettings&gt;](uwidgets.core.interfaces.idataprovider-1)
+Implements [IDataProvider&lt;AppSettings&gt;](./uwidgets/core/interfaces/idataprovider-1)

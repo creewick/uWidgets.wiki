@@ -6,7 +6,7 @@ Namespace: uWidgets.Core.Models
 public class WidgetLayout : System.IEquatable`1[[uWidgets.Core.Models.WidgetLayout, uWidgets.Core, Version=0.3.2.0, Culture=neutral, PublicKeyToken=null]]
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [WidgetLayout](uwidgets.core.models.widgetlayout)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [WidgetLayout](./uwidgets/core/models/widgetlayout)<br>
 Implements [IEquatable&lt;WidgetLayout&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.iequatable-1)<br>
 Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [NullableAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullableattribute)
 
@@ -124,7 +124,7 @@ protected WidgetLayout(WidgetLayout original)
 
 #### Parameters
 
-`original` [WidgetLayout](uwidgets.core.models.widgetlayout)<br>
+`original` [WidgetLayout](./uwidgets/core/models/widgetlayout)<br>
 
 ## Methods
 
@@ -212,7 +212,7 @@ public bool Equals(WidgetLayout other)
 
 #### Parameters
 
-`other` [WidgetLayout](uwidgets.core.models.widgetlayout)<br>
+`other` [WidgetLayout](./uwidgets/core/models/widgetlayout)<br>
 
 #### Returns
 
@@ -226,7 +226,7 @@ public WidgetLayout <Clone>$()
 
 #### Returns
 
-[WidgetLayout](uwidgets.core.models.widgetlayout)<br>
+[WidgetLayout](./uwidgets/core/models/widgetlayout)<br>
 
 ### **Deconstruct(String&, String&, Int32&, Int32&, Int32&, Int32&, Nullable`1&)**
 
