@@ -2,7 +2,9 @@
 
 Namespace: uWidgets.Core.Interfaces
 
-Test
+Service for reading and writing application settings, stored in `appsettings.json`.
+
+See [AppSettings](./uwidgets.core.models.appsettings)
 
 ```csharp
 public interface IAppSettingsProvider : IDataProvider`1

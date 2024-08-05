@@ -2,6 +2,10 @@
 
 Namespace: uWidgets.Core.Interfaces
 
+Service for setting the application's theme.
+
+See [Theme](./uwidgets.core.models.theme)
+
 ```csharp
 public interface IThemeService
 ```
@@ -12,6 +16,8 @@ Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/ap
 
 ### **Apply(Theme)**
 
+Apply the specified theme.
+
 ```csharp
 void Apply(Theme theme)
 ```
@@ -19,3 +25,4 @@ void Apply(Theme theme)
 #### Parameters
 
 `theme` [Theme](./uwidgets.core.models.theme)<br>
+Theme to apply
