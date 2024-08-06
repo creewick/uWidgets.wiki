@@ -3,7 +3,7 @@
 - [Step-by-Step Guide](#step-by-step-guide)
   - [0. Prerequisites](#0-prerequisites)
   - [1. Clone the Repository](#1-clone-the-repository)
-  - [2. Prepare a New Project](#2-create-a-new-project)
+  - [2. Prepare a New Project](#2-prepare-a-new-project)
   - [3. Adding a View](#3-adding-a-view)
   - [4. Adding a ViewModel](#4-adding-a-viewmodel)
     - [4.1. Using View's code behind as ViewModel](#41-using-views-code-behind-as-viewmodel)
