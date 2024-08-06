@@ -7,8 +7,8 @@
   - [3. Populate the Folders](#3-populate-the-folders)
   - [4. Adding a View](#4-adding-a-view)
   - [5. Adding a View Model](#4-adding-a-view-model)
-    - [5.1. Adding a View Model](#51-using-views-code-behind-as-viewmodel)
-    - [5.2. Adding a View Model](#52-use-a-separate-class-as-viewmodel)
+    - [5.1. Using View's code behind as ViewModel](#51-using-views-code-behind-as-viewmodel)
+    - [5.2. Using a separate class as ViewModel](#52-use-a-separate-class-as-viewmodel)
 
 ## Understanding uWidgets
 
@@ -144,7 +144,7 @@ For widgets with no complex logic, use can set the code behind class as ViewMode
   </UserControl>
   ```
 
-#### 5.2. Use a separate class as ViewModel
+#### 5.2. Using a separate class as ViewModel
 
 For widgets with complex logic, create a separate class
 
