@@ -6,7 +6,7 @@
   - [2. Create a New Project](#2-create-a-new-project)
   - [3. Populate the Folders](#3-populate-the-folders)
   - [4. Adding a View](#4-adding-a-view)
-  - [5. Adding a View Model](#4-adding-a-view-model)
+  - [5. Adding a ViewModel](#4-adding-a-viewmodel)
     - [5.1. Using View's code behind as ViewModel](#51-using-views-code-behind-as-viewmodel)
     - [5.2. Using a separate class as ViewModel](#52-use-a-separate-class-as-viewmodel)
 
@@ -114,7 +114,7 @@ View is a class that represents widget's UI.
   You will see your project's assembly name in the sidebar menu.<br/>
   Click it, and you will see your View in the gallery.
 
-### 5. Adding a View Model
+### 5. Adding a ViewModel
 
 ViewModel is a class that holds the data that the view needs to display.
 
