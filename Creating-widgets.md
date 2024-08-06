@@ -3,12 +3,11 @@
 - [Step-by-Step Guide](#step-by-step-guide)
   - [0. Prerequisites](#0-prerequisites)
   - [1. Clone the Repository](#1-clone-the-repository)
-  - [2. Create a New Project](#2-create-a-new-project)
-  - [3. Populate the Folders](#3-populate-the-folders)
-  - [4. Adding a View](#4-adding-a-view)
-  - [5. Adding a ViewModel](#4-adding-a-viewmodel)
-    - [5.1. Using View's code behind as ViewModel](#51-using-views-code-behind-as-viewmodel)
-    - [5.2. Using a separate class as ViewModel](#52-use-a-separate-class-as-viewmodel)
+  - [2. Prepare a New Project](#2-create-a-new-project)
+  - [3. Adding a View](#3-adding-a-view)
+  - [4. Adding a ViewModel](#4-adding-a-viewmodel)
+    - [4.1. Using View's code behind as ViewModel](#41-using-views-code-behind-as-viewmodel)
+    - [4.2. Using a separate class as ViewModel](#42-use-a-separate-class-as-viewmodel)
 
 ## Understanding uWidgets
 
@@ -33,7 +32,7 @@ Start by cloning the repository where your widget development will take place.
 ```
 git clone https://github.com/creewick/uWidgets.git
 ```
-### 2. Create a New Project
+### 2. Prepare a New Project
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/38a455be-e33e-4c23-8e1b-9da297e39401" align="right">
 
 - Open `./src/uWidgets.sln` with your IDE
@@ -59,23 +58,21 @@ git clone https://github.com/creewick/uWidgets.git
   [assembly: AssemblyCompany("<author-name>")]
   [assembly: AssemblyVersion("<widget-version>")]
   ```
-### 3. Populate the folders
-
-Typically, your project would look like this:
-```
-├─ Locales
-│  └─ ...
-├─ Models
-│  └─ ...
-├─ ViewModels
-│  └─ ...
-├─ Views
-│  └─ ...
-├─ AssemblyInfo.cs
-└─ MyWidgetName.csproj
-```
-
-### 4. Adding a View
+- Populate the folders<br/>
+  Typically, your project would look like this:
+  ```
+  ├─ Locales
+  │  └─ ...
+  ├─ Models
+  │  └─ ...
+  ├─ ViewModels
+  │  └─ ...
+  ├─ Views
+  │  └─ ...
+  ├─ AssemblyInfo.cs
+  └─ MyWidgetName.csproj
+  ```
+### 3. Adding a View
 
 View is a class that represents widget's UI.
 
@@ -114,11 +111,11 @@ View is a class that represents widget's UI.
   You will see your project's assembly name in the sidebar menu.<br/>
   Click it, and you will see your View in the gallery.
 
-### 5. Adding a ViewModel
+### 4. Adding a ViewModel
 
 ViewModel is a class that holds the data that the view needs to display.
 
-#### 5.1. Using View's code behind as ViewModel
+#### 4.1. Using View's code behind as ViewModel
 
 For widgets with no complex logic, use can set the code behind class as ViewModel.
 
@@ -144,7 +141,7 @@ For widgets with no complex logic, use can set the code behind class as ViewMode
   </UserControl>
   ```
 
-#### 5.2. Using a separate class as ViewModel
+#### 4.2. Using a separate class as ViewModel
 
 For widgets with complex logic, create a separate class
 
