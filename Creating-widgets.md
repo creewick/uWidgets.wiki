@@ -114,7 +114,7 @@ View is a class that represents widget's UI.
   You will see your project's assembly name in the sidebar menu.<br/>
   Click it, and you will see your View in the gallery.
 
-### 5. Adding a ViewModel
+### 5. Adding a View Model
 
 ViewModel is a class that holds the data that the view needs to display.
 
