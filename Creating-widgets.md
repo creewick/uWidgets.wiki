@@ -1,4 +1,14 @@
-## Table of Content
+## Table of Contents
+- [Understanding uWidgets](#understanding-uwidgets)
+- [Step-by-Step Guide](#step-by-step-guide)
+  - [0. Prerequisites](#0-prerequisites)
+  - [1. Clone the Repository](#1-clone-the-repository)
+  - [2. Create a New Project](#2-create-a-new-project)
+  - [3. Populate the Folders](#3-populate-the-folders)
+  - [4. Adding a View](#4-adding-a-view)
+  - [5. Adding a View Model](#4-adding-a-view-model)
+    - [5.1. Adding a View Model](#51-using-views-code-behind-as-viewmodel)
+    - [5.2. Adding a View Model](#52-use-a-separate-class-as-viewmodel)
 
 ## Understanding uWidgets
 
@@ -18,6 +28,8 @@ Before you begin, ensure you have the following prerequisites:
 - **IDE:** Visual Studio or JetBrains Rider
 
 ### 1. Clone the Repository
+
+Start by cloning the repository where your widget development will take place.
 ```
 git clone https://github.com/creewick/uWidgets.git
 ```
@@ -65,13 +77,31 @@ Typically, your project would look like this:
 
 ### 4. Adding a View
 
-- Create a new `Avalonia User Control` under the `Views` folder
+View is a class that represents widget's UI.
+
+- Create a new `Avalonia User Control` under the `Views` folder<br/>
+  It will generate two files: 
+  - Layout file (`.axaml`)
   ```xml
   <UserControl xmlns="https://github.com/avaloniaui"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         x:Class="MyWidget.Views.MyWidgetView">
     <TextBlock Text="My Widget" />
   </UserControl>
+  ```
+  - and Code Behind file (`.axaml.cs`)
+  ```csharp
+  using Avalonia.Controls;
+
+  namespace MyWidget.Views;
+
+  public partial class MyWidgetView : UserControl
+  {
+      public MyWidgetView()
+      {
+          InitializeComponent();
+      }
+  }
   ```
 
 - Register your View in the `AssemblyInfo.cs` using [WidgetInfoAttribute](https://github.com/creewick/uWidgets/wiki/uwidgets.core.models.widgetinfoattribute)
@@ -83,3 +113,64 @@ Typically, your project would look like this:
 - Build the solution and run the `uWidgets` project.<br/>
   You will see your project's assembly name in the sidebar menu.<br/>
   Click it, and you will see your View in the gallery.
+
+### 5. Adding a ViewModel
+
+ViewModel is a class that holds the data that the view needs to display.
+
+#### 5.1. Using View's code behind as ViewModel
+
+For widgets with no complex logic, use can set the code behind class as ViewModel.
+
+- Use `DataContext = this` in code behind
+  ```csharp
+  public string Text { get; } = "Hello World";
+
+  public MyWidgetView()
+  {
+      DataContext = this;
+      InitializeComponent();
+  }
+  ```
+- Add `x:DataType="views:MyWidgetView"` as `<UserControl>`'s attribute
+
+- Use `{Binding <PropertyName>}` to get your data
+  ```xml
+  <UserControl xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="MyWidget.Views.MyWidgetView"
+        x:DataType="views:MyWidgetView">
+    <TextBlock Text="{Binding Text}" />
+  </UserControl>
+  ```
+
+#### 5.2. Use a separate class as ViewModel
+
+For widgets with complex logic, create a separate class
+
+- Create a class under the `ViewModels` folder
+  ```csharp
+  public class MyWidgetViewModel
+  {
+      public string Text { get; } = "Hello World";
+  }
+  ```
+- Set it's instance as `DataContext`
+  ```csharp
+  public MyWidgetView()
+  {
+      DataContext = new MyWidgetViewModel();
+      InitializeComponent();
+  }
+  ```
+- Add `x:DataType="viewsModels:MyWidgetViewModel"` as `<UserControl>`'s attribute
+
+- Use `{Binding <PropertyName>}` to get your data
+  ```xml
+  <UserControl xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="MyWidget.Views.MyWidgetView"
+        x:DataType="viewsModels:MyWidgetViewModel">
+    <TextBlock Text="{Binding Text}" />
+  </UserControl>
+  ```
