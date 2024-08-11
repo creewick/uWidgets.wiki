@@ -11,10 +11,10 @@ public interface IWidgetFactory<TWindow, TControl>
 #### Type Parameters
 
 `TWindow`<br>
-Type of window. For Avalonia, use
+Type of window. For Avalonia, use `Avalonia.Controls.Window`
 
 `TControl`<br>
-Type of user control. For Avalonia, use
+Type of user control. For Avalonia, use `Avalonia.Controls.UserControl`
 
 Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute)
 

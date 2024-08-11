@@ -18,6 +18,8 @@
 
 [ILocaleService](./uwidgets.core.interfaces.ilocaleservice)
 
+[IStartupService](./uwidgets.core.interfaces.istartupservice)
+
 [IThemeService](./uwidgets.core.interfaces.ithemeservice)
 
 [IWidgetFactory&lt;TWindow, TControl&gt;](./uwidgets.core.interfaces.iwidgetfactory-2)
@@ -26,23 +28,27 @@
 
 ## uWidgets.Core.Models
 
-[AppSettings](./uwidgets.core.models.appsettings)
-
 [AssemblyInfo](./uwidgets.core.models.assemblyinfo)
 
-[Dimensions](./uwidgets.core.models.dimensions)
-
-[Layout](./uwidgets.core.models.layout)
-
-[LocaleAttribute](./uwidgets.core.models.localeattribute)
-
-[Region](./uwidgets.core.models.region)
-
-[Theme](./uwidgets.core.models.theme)
-
-[WidgetInfoAttribute](./uwidgets.core.models.widgetinfoattribute)
-
 [WidgetLayout](./uwidgets.core.models.widgetlayout)
+
+## uWidgets.Core.Models.Attributes
+
+[LocaleAttribute](./uwidgets.core.models.attributes.localeattribute)
+
+[WidgetInfoAttribute](./uwidgets.core.models.attributes.widgetinfoattribute)
+
+## uWidgets.Core.Models.Settings
+
+[AppSettings](./uwidgets.core.models.settings.appsettings)
+
+[Dimensions](./uwidgets.core.models.settings.dimensions)
+
+[Layout](./uwidgets.core.models.settings.layout)
+
+[Region](./uwidgets.core.models.settings.region)
+
+[Theme](./uwidgets.core.models.settings.theme)
 
 ## uWidgets.Core.Services
 

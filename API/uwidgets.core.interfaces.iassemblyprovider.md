@@ -94,3 +94,20 @@ Activated object.
 
 [InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/system.invalidoperationexception)<br>
 No matching constructor is found.
+
+### **GetLocaleResourceManager(Assembly)**
+
+Get the locale resource manager of the specified assembly.
+
+```csharp
+ResourceManager GetLocaleResourceManager(Assembly assembly)
+```
+
+#### Parameters
+
+`assembly` [Assembly](https://docs.microsoft.com/en-us/dotnet/api/system.reflection.assembly)<br>
+The assembly to get the locale resource manager from.
+
+#### Returns
+
+[ResourceManager](https://docs.microsoft.com/en-us/dotnet/api/system.resources.resourcemanager)<br>

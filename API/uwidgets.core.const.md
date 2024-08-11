@@ -2,6 +2,8 @@
 
 Namespace: uWidgets.Core
 
+Constants for the application.
+
 ```csharp
 public static class Const
 ```
@@ -11,13 +13,9 @@ Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/ap
 
 ## Fields
 
-### **AppName**
-
-```csharp
-public static string AppName;
-```
-
 ### **CurrentFolder**
+
+The folder with the application.
 
 ```csharp
 public static string CurrentFolder;
@@ -25,11 +23,15 @@ public static string CurrentFolder;
 
 ### **WidgetsFolder**
 
+The folder with the widgets.
+
 ```csharp
 public static string WidgetsFolder;
 ```
 
 ### **AppSettingsFile**
+
+The path to the application settings file.
 
 ```csharp
 public static string AppSettingsFile;
@@ -37,6 +39,16 @@ public static string AppSettingsFile;
 
 ### **LayoutFile**
 
+The path to the layout file.
+
 ```csharp
 public static string LayoutFile;
+```
+
+### **AppName**
+
+The name of the application.
+
+```csharp
+public static string AppName;
 ```

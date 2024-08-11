@@ -11,7 +11,7 @@ public interface IGridService<T>
 #### Type Parameters
 
 `T`<br>
-Type of window. For Avalonia, use
+Type of window. For Avalonia, use `Avalonia.Controls.Window`
 
 Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute)
 

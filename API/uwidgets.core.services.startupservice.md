@@ -3,18 +3,26 @@
 Namespace: uWidgets.Core.Services
 
 ```csharp
-public static class StartupService
+public class StartupService : uWidgets.Core.Interfaces.IStartupService
 ```
 
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [StartupService](./uwidgets.core.services.startupservice)<br>
-Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [NullableAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullableattribute)
+Implements [IStartupService](./uwidgets.core.interfaces.istartupservice)
+
+## Constructors
+
+### **StartupService()**
+
+```csharp
+public StartupService()
+```
 
 ## Methods
 
-### **Set(Boolean)**
+### **SetRunOnStartup(Boolean)**
 
 ```csharp
-public static bool Set(bool value)
+public bool SetRunOnStartup(bool value)
 ```
 
 #### Parameters

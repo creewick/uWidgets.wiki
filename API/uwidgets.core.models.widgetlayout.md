@@ -2,8 +2,10 @@
 
 Namespace: uWidgets.Core.Models
 
+Layout of a single widget, stored in `layout.json`.
+
 ```csharp
-public class WidgetLayout : System.IEquatable`1[[uWidgets.Core.Models.WidgetLayout, uWidgets.Core, Version=0.3.2.0, Culture=neutral, PublicKeyToken=null]]
+public class WidgetLayout : System.IEquatable`1[[uWidgets.Core.Models.WidgetLayout, uWidgets.Core, Version=0.4.0.0, Culture=neutral, PublicKeyToken=null]]
 ```
 
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [WidgetLayout](./uwidgets.core.models.widgetlayout)<br>
@@ -24,6 +26,8 @@ protected Type EqualityContract { get; }
 
 ### **Type**
 
+Assembly name of the widget.
+
 ```csharp
 public string Type { get; set; }
 ```
@@ -33,6 +37,8 @@ public string Type { get; set; }
 [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
 ### **SubType**
+
+UserControl name of the widget.
 
 ```csharp
 public string SubType { get; set; }
@@ -44,6 +50,8 @@ public string SubType { get; set; }
 
 ### **X**
 
+X coordinate of the widget's top-left corner.
+
 ```csharp
 public int X { get; set; }
 ```
@@ -53,6 +61,8 @@ public int X { get; set; }
 [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
 
 ### **Y**
+
+Y coordinate of the widget's top-left corner.
 
 ```csharp
 public int Y { get; set; }
@@ -64,6 +74,8 @@ public int Y { get; set; }
 
 ### **Width**
 
+Width of the widget.
+
 ```csharp
 public int Width { get; set; }
 ```
@@ -74,6 +86,8 @@ public int Width { get; set; }
 
 ### **Height**
 
+Height of the widget.
+
 ```csharp
 public int Height { get; set; }
 ```
@@ -83,6 +97,8 @@ public int Height { get; set; }
 [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
 
 ### **Settings**
+
+Widget's model as
 
 ```csharp
 public Nullable<JsonElement> Settings { get; set; }
@@ -96,6 +112,8 @@ public Nullable<JsonElement> Settings { get; set; }
 
 ### **WidgetLayout(String, String, Int32, Int32, Int32, Int32, Nullable&lt;JsonElement&gt;)**
 
+Layout of a single widget, stored in `layout.json`.
+
 ```csharp
 public WidgetLayout(string Type, string SubType, int X, int Y, int Width, int Height, Nullable<JsonElement> Settings)
 ```
@@ -103,18 +121,25 @@ public WidgetLayout(string Type, string SubType, int X, int Y, int Width, int He
 #### Parameters
 
 `Type` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+Assembly name of the widget.
 
 `SubType` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+UserControl name of the widget.
 
 `X` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+X coordinate of the widget's top-left corner.
 
 `Y` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+Y coordinate of the widget's top-left corner.
 
 `Width` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+Width of the widget.
 
 `Height` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+Height of the widget.
 
 `Settings` [Nullable&lt;JsonElement&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.nullable-1)<br>
+Widget's model as
 
 ### **WidgetLayout(WidgetLayout)**
 
@@ -130,6 +155,8 @@ protected WidgetLayout(WidgetLayout original)
 
 ### **GetModel&lt;T&gt;()**
 
+Get the widget's model.
+
 ```csharp
 public T GetModel<T>()
 ```
@@ -137,12 +164,16 @@ public T GetModel<T>()
 #### Type Parameters
 
 `T`<br>
+Type of the widget's model.
 
 #### Returns
 
 T<br>
+Widget's model.
 
 ### **GetModel(Type)**
+
+Get the widget's model.
 
 ```csharp
 public object GetModel(Type type)
@@ -151,10 +182,12 @@ public object GetModel(Type type)
 #### Parameters
 
 `type` [Type](https://docs.microsoft.com/en-us/dotnet/api/system.type)<br>
+Type of the widget's model.
 
 #### Returns
 
 [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object)<br>
+Widget's model.
 
 ### **ToString()**
 

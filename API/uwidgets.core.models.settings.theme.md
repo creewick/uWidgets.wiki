@@ -1,12 +1,14 @@
 # Theme
 
-Namespace: uWidgets.Core.Models
+Namespace: uWidgets.Core.Models.Settings
+
+Application theme settings.
 
 ```csharp
-public class Theme : System.IEquatable`1[[uWidgets.Core.Models.Theme, uWidgets.Core, Version=0.3.2.0, Culture=neutral, PublicKeyToken=null]]
+public class Theme : System.IEquatable`1[[uWidgets.Core.Models.Settings.Theme, uWidgets.Core, Version=0.4.0.0, Culture=neutral, PublicKeyToken=null]]
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Theme](./uwidgets.core.models.theme)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Theme](./uwidgets.core.models.settings.theme)<br>
 Implements [IEquatable&lt;Theme&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.iequatable-1)<br>
 Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [NullableAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullableattribute)
 
@@ -24,6 +26,10 @@ protected Type EqualityContract { get; }
 
 ### **DarkMode**
 
+Should the application use the dark mode
+
+`null` to use system settings
+
 ```csharp
 public Nullable<bool> DarkMode { get; set; }
 ```
@@ -33,6 +39,10 @@ public Nullable<bool> DarkMode { get; set; }
 [Nullable&lt;Boolean&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.nullable-1)<br>
 
 ### **AccentColor**
+
+Accent color in HEX format
+
+`null` to use system accent color
 
 ```csharp
 public string AccentColor { get; set; }
@@ -44,6 +54,8 @@ public string AccentColor { get; set; }
 
 ### **Transparency**
 
+Should the application use transparency effects
+
 ```csharp
 public bool Transparency { get; set; }
 ```
@@ -53,6 +65,8 @@ public bool Transparency { get; set; }
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
 
 ### **Monochrome**
+
+Should the application use monochrome theme
 
 ```csharp
 public bool Monochrome { get; set; }
@@ -66,6 +80,8 @@ public bool Monochrome { get; set; }
 
 ### **Theme(Nullable&lt;Boolean&gt;, String, Boolean, Boolean)**
 
+Application theme settings.
+
 ```csharp
 public Theme(Nullable<bool> DarkMode, string AccentColor, bool Transparency, bool Monochrome)
 ```
@@ -73,12 +89,20 @@ public Theme(Nullable<bool> DarkMode, string AccentColor, bool Transparency, boo
 #### Parameters
 
 `DarkMode` [Nullable&lt;Boolean&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.nullable-1)<br>
+Should the application use the dark mode
+
+`null` to use system settings
 
 `AccentColor` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+Accent color in HEX format
+
+`null` to use system accent color
 
 `Transparency` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+Should the application use transparency effects
 
 `Monochrome` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+Should the application use monochrome theme
 
 ### **Theme(Theme)**
 
@@ -88,7 +112,7 @@ protected Theme(Theme original)
 
 #### Parameters
 
-`original` [Theme](./uwidgets.core.models.theme)<br>
+`original` [Theme](./uwidgets.core.models.settings.theme)<br>
 
 ## Methods
 
@@ -148,7 +172,7 @@ public bool Equals(Theme other)
 
 #### Parameters
 
-`other` [Theme](./uwidgets.core.models.theme)<br>
+`other` [Theme](./uwidgets.core.models.settings.theme)<br>
 
 #### Returns
 
@@ -162,7 +186,7 @@ public Theme <Clone>$()
 
 #### Returns
 
-[Theme](./uwidgets.core.models.theme)<br>
+[Theme](./uwidgets.core.models.settings.theme)<br>
 
 ### **Deconstruct(Nullable`1&, String&, Boolean&, Boolean&)**
 

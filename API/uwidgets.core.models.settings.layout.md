@@ -1,12 +1,14 @@
 # Layout
 
-Namespace: uWidgets.Core.Models
+Namespace: uWidgets.Core.Models.Settings
+
+Widget sizing and positioning settings.
 
 ```csharp
-public class Layout : System.IEquatable`1[[uWidgets.Core.Models.Layout, uWidgets.Core, Version=0.3.2.0, Culture=neutral, PublicKeyToken=null]]
+public class Layout : System.IEquatable`1[[uWidgets.Core.Models.Settings.Layout, uWidgets.Core, Version=0.4.0.0, Culture=neutral, PublicKeyToken=null]]
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Layout](./uwidgets.core.models.layout)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Layout](./uwidgets.core.models.settings.layout)<br>
 Implements [IEquatable&lt;Layout&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.iequatable-1)<br>
 Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [NullableAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullableattribute)
 
@@ -24,6 +26,8 @@ protected Type EqualityContract { get; }
 
 ### **SnapSize**
 
+Should widget's size be snapped to the grid
+
 ```csharp
 public bool SnapSize { get; set; }
 ```
@@ -33,6 +37,8 @@ public bool SnapSize { get; set; }
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
 
 ### **LockSize**
+
+Disable resizing a widget
 
 ```csharp
 public bool LockSize { get; set; }
@@ -44,6 +50,8 @@ public bool LockSize { get; set; }
 
 ### **SnapPosition**
 
+Should widget's position be snapped to the grid
+
 ```csharp
 public bool SnapPosition { get; set; }
 ```
@@ -53,6 +61,8 @@ public bool SnapPosition { get; set; }
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
 
 ### **LockPosition**
+
+Disable moving a widget
 
 ```csharp
 public bool LockPosition { get; set; }
@@ -66,6 +76,8 @@ public bool LockPosition { get; set; }
 
 ### **Layout(Boolean, Boolean, Boolean, Boolean)**
 
+Widget sizing and positioning settings.
+
 ```csharp
 public Layout(bool SnapSize, bool LockSize, bool SnapPosition, bool LockPosition)
 ```
@@ -73,12 +85,16 @@ public Layout(bool SnapSize, bool LockSize, bool SnapPosition, bool LockPosition
 #### Parameters
 
 `SnapSize` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+Should widget's size be snapped to the grid
 
 `LockSize` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+Disable resizing a widget
 
 `SnapPosition` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+Should widget's position be snapped to the grid
 
 `LockPosition` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+Disable moving a widget
 
 ### **Layout(Layout)**
 
@@ -88,7 +104,7 @@ protected Layout(Layout original)
 
 #### Parameters
 
-`original` [Layout](./uwidgets.core.models.layout)<br>
+`original` [Layout](./uwidgets.core.models.settings.layout)<br>
 
 ## Methods
 
@@ -148,7 +164,7 @@ public bool Equals(Layout other)
 
 #### Parameters
 
-`other` [Layout](./uwidgets.core.models.layout)<br>
+`other` [Layout](./uwidgets.core.models.settings.layout)<br>
 
 #### Returns
 
@@ -162,7 +178,7 @@ public Layout <Clone>$()
 
 #### Returns
 
-[Layout](./uwidgets.core.models.layout)<br>
+[Layout](./uwidgets.core.models.settings.layout)<br>
 
 ### **Deconstruct(Boolean&, Boolean&, Boolean&, Boolean&)**
 

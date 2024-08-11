@@ -4,7 +4,7 @@ Namespace: uWidgets.Core.Interfaces
 
 Service for reading and writing layout settings, stored in `layout.json`.
 
-See [Layout](./uwidgets.core.models.layout)
+See [Layout](./uwidgets.core.models.settings.layout)
 
 ```csharp
 public interface ILayoutProvider : IDataProvider`1

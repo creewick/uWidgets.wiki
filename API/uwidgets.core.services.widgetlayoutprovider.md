@@ -3,7 +3,7 @@
 Namespace: uWidgets.Core.Services
 
 ```csharp
-public class WidgetLayoutProvider : uWidgets.Core.Interfaces.IWidgetLayoutProvider, uWidgets.Core.Interfaces.IDataProvider`1[[uWidgets.Core.Models.WidgetLayout, uWidgets.Core, Version=0.3.2.0, Culture=neutral, PublicKeyToken=null]]
+public class WidgetLayoutProvider : uWidgets.Core.Interfaces.IWidgetLayoutProvider, uWidgets.Core.Interfaces.IDataProvider`1[[uWidgets.Core.Models.WidgetLayout, uWidgets.Core, Version=0.4.0.0, Culture=neutral, PublicKeyToken=null]]
 ```
 
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [WidgetLayoutProvider](./uwidgets.core.services.widgetlayoutprovider)<br>

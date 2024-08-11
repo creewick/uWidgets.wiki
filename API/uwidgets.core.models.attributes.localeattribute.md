@@ -1,17 +1,23 @@
 # LocaleAttribute
 
-Namespace: uWidgets.Core.Models
+Namespace: uWidgets.Core.Models.Attributes
+
+Attribute to mark an assembly's locale.
+
+Use it in your `AssemblyInfo`.
 
 ```csharp
 public class LocaleAttribute : System.Attribute
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Attribute](https://docs.microsoft.com/en-us/dotnet/api/system.attribute) → [LocaleAttribute](./uwidgets.core.models.localeattribute)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Attribute](https://docs.microsoft.com/en-us/dotnet/api/system.attribute) → [LocaleAttribute](./uwidgets.core.models.attributes.localeattribute)<br>
 Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [NullableAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullableattribute), [AttributeUsageAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.attributeusageattribute)
 
 ## Properties
 
 ### **LocaleType**
+
+Type of auto-generated `Locale.Designer.cs` class.
 
 ```csharp
 public Type LocaleType { get; }
@@ -22,6 +28,8 @@ public Type LocaleType { get; }
 [Type](https://docs.microsoft.com/en-us/dotnet/api/system.type)<br>
 
 ### **DisplayName**
+
+Resource key of your assembly's display name.
 
 ```csharp
 public string DisplayName { get; }
@@ -45,6 +53,10 @@ public object TypeId { get; }
 
 ### **LocaleAttribute(Type, String)**
 
+Attribute to mark an assembly's locale.
+
+Use it in your `AssemblyInfo`.
+
 ```csharp
 public LocaleAttribute(Type localeType, string displayName)
 ```
@@ -52,5 +64,7 @@ public LocaleAttribute(Type localeType, string displayName)
 #### Parameters
 
 `localeType` [Type](https://docs.microsoft.com/en-us/dotnet/api/system.type)<br>
+Type of auto-generated `Locale.Designer.cs` class
 
 `displayName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+Resource key of your assembly's display name

@@ -4,7 +4,7 @@ Namespace: uWidgets.Core.Interfaces
 
 Service for setting the application's theme.
 
-See [Theme](./uwidgets.core.models.theme)
+See [Theme](./uwidgets.core.models.settings.theme)
 
 ```csharp
 public interface IThemeService
@@ -24,5 +24,5 @@ void Apply(Theme theme)
 
 #### Parameters
 
-`theme` [Theme](./uwidgets.core.models.theme)<br>
+`theme` [Theme](./uwidgets.core.models.settings.theme)<br>
 Theme to apply

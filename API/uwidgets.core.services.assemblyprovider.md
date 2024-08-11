@@ -14,6 +14,8 @@ Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/ap
 
 ### **AssemblyProvider(IServiceProvider)**
 
+Initializes a new instance of the [AssemblyProvider](./uwidgets.core.services.assemblyprovider) class.
+
 ```csharp
 public AssemblyProvider(IServiceProvider serviceProvider)
 ```
@@ -21,6 +23,7 @@ public AssemblyProvider(IServiceProvider serviceProvider)
 #### Parameters
 
 `serviceProvider` IServiceProvider<br>
+The service provider.
 
 ## Methods
 
@@ -77,3 +80,17 @@ public object Activate(Type type, Object[] args)
 #### Returns
 
 [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object)<br>
+
+### **GetLocaleResourceManager(Assembly)**
+
+```csharp
+public ResourceManager GetLocaleResourceManager(Assembly assembly)
+```
+
+#### Parameters
+
+`assembly` [Assembly](https://docs.microsoft.com/en-us/dotnet/api/system.reflection.assembly)<br>
+
+#### Returns
+
+[ResourceManager](https://docs.microsoft.com/en-us/dotnet/api/system.resources.resourcemanager)<br>
