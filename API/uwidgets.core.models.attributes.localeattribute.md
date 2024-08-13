@@ -39,6 +39,18 @@ public string DisplayName { get; }
 
 [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
+### **IconData**
+
+Icon data of your assembly.
+
+```csharp
+public string IconData { get; }
+```
+
+#### Property Value
+
+[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+
 ### **TypeId**
 
 ```csharp
@@ -51,14 +63,14 @@ public object TypeId { get; }
 
 ## Constructors
 
-### **LocaleAttribute(Type, String)**
+### **LocaleAttribute(Type, String, String)**
 
 Attribute to mark an assembly's locale.
 
 Use it in your `AssemblyInfo`.
 
 ```csharp
-public LocaleAttribute(Type localeType, string displayName)
+public LocaleAttribute(Type localeType, string displayName, string iconData)
 ```
 
 #### Parameters
@@ -68,3 +80,5 @@ Type of auto-generated `Locale.Designer.cs` class
 
 `displayName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 Resource key of your assembly's display name
+
+`iconData` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>

@@ -82,14 +82,26 @@ public Version Version { get; set; }
 
 [Version](https://docs.microsoft.com/en-us/dotnet/api/system.version)<br>
 
+### **IconData**
+
+Icon data of the assembly.
+
+```csharp
+public string IconData { get; set; }
+```
+
+#### Property Value
+
+[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+
 ## Constructors
 
-### **AssemblyInfo(String, String, String, String, Version)**
+### **AssemblyInfo(String, String, String, String, Version, String)**
 
 Represents the information of an assembly.
 
 ```csharp
-public AssemblyInfo(string FilePath, string AssemblyName, string DisplayName, string Author, Version Version)
+public AssemblyInfo(string FilePath, string AssemblyName, string DisplayName, string Author, Version Version, string IconData)
 ```
 
 #### Parameters
@@ -107,6 +119,9 @@ Author of the assembly.
 
 `Version` [Version](https://docs.microsoft.com/en-us/dotnet/api/system.version)<br>
 Version of the assembly.
+
+`IconData` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+Icon data of the assembly.
 
 ### **AssemblyInfo(AssemblyInfo)**
 
@@ -192,10 +207,10 @@ public AssemblyInfo <Clone>$()
 
 [AssemblyInfo](./uwidgets.core.models.assemblyinfo)<br>
 
-### **Deconstruct(String&, String&, String&, String&, Version&)**
+### **Deconstruct(String&, String&, String&, String&, Version&, String&)**
 
 ```csharp
-public void Deconstruct(String& FilePath, String& AssemblyName, String& DisplayName, String& Author, Version& Version)
+public void Deconstruct(String& FilePath, String& AssemblyName, String& DisplayName, String& Author, Version& Version, String& IconData)
 ```
 
 #### Parameters
@@ -209,3 +224,5 @@ public void Deconstruct(String& FilePath, String& AssemblyName, String& DisplayN
 `Author` [String&](https://docs.microsoft.com/en-us/dotnet/api/system.string&)<br>
 
 `Version` [Version&](https://docs.microsoft.com/en-us/dotnet/api/system.version&)<br>
+
+`IconData` [String&](https://docs.microsoft.com/en-us/dotnet/api/system.string&)<br>
