@@ -64,6 +64,18 @@ public bool Transparency { get; set; }
 
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
 
+### **OpacityLevel**
+
+Widget's background opacity level
+
+```csharp
+public double OpacityLevel { get; set; }
+```
+
+#### Property Value
+
+[Double](https://docs.microsoft.com/en-us/dotnet/api/system.double)<br>
+
 ### **Monochrome**
 
 Should the application use monochrome theme
@@ -102,12 +114,12 @@ public string FontFamily { get; set; }
 
 ## Constructors
 
-### **Theme(Nullable&lt;Boolean&gt;, String, Boolean, Boolean, Boolean, String)**
+### **Theme(Nullable&lt;Boolean&gt;, String, Boolean, Double, Boolean, Boolean, String)**
 
 Application theme settings.
 
 ```csharp
-public Theme(Nullable<bool> DarkMode, string AccentColor, bool Transparency, bool Monochrome, bool UseNativeFrame, string FontFamily)
+public Theme(Nullable<bool> DarkMode, string AccentColor, bool Transparency, double OpacityLevel, bool Monochrome, bool UseNativeFrame, string FontFamily)
 ```
 
 #### Parameters
@@ -124,6 +136,9 @@ Accent color in HEX format
 
 `Transparency` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
 Should the application use transparency effects
+
+`OpacityLevel` [Double](https://docs.microsoft.com/en-us/dotnet/api/system.double)<br>
+Widget's background opacity level
 
 `Monochrome` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
 Should the application use monochrome theme
@@ -218,10 +233,10 @@ public Theme <Clone>$()
 
 [Theme](./uwidgets.core.models.settings.theme)<br>
 
-### **Deconstruct(Nullable`1&, String&, Boolean&, Boolean&, Boolean&, String&)**
+### **Deconstruct(Nullable`1&, String&, Boolean&, Double&, Boolean&, Boolean&, String&)**
 
 ```csharp
-public void Deconstruct(Nullable`1& DarkMode, String& AccentColor, Boolean& Transparency, Boolean& Monochrome, Boolean& UseNativeFrame, String& FontFamily)
+public void Deconstruct(Nullable`1& DarkMode, String& AccentColor, Boolean& Transparency, Double& OpacityLevel, Boolean& Monochrome, Boolean& UseNativeFrame, String& FontFamily)
 ```
 
 #### Parameters
@@ -231,6 +246,8 @@ public void Deconstruct(Nullable`1& DarkMode, String& AccentColor, Boolean& Tran
 `AccentColor` [String&](https://docs.microsoft.com/en-us/dotnet/api/system.string&)<br>
 
 `Transparency` [Boolean&](https://docs.microsoft.com/en-us/dotnet/api/system.boolean&)<br>
+
+`OpacityLevel` [Double&](https://docs.microsoft.com/en-us/dotnet/api/system.double&)<br>
 
 `Monochrome` [Boolean&](https://docs.microsoft.com/en-us/dotnet/api/system.boolean&)<br>
 
