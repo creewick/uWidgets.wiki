@@ -5,7 +5,7 @@ Namespace: uWidgets.Core.Models.Settings
 Application settings, stored in `appsettings.json`.
 
 ```csharp
-public class AppSettings : System.IEquatable`1[[uWidgets.Core.Models.Settings.AppSettings, uWidgets.Core, Version=0.4.0.0, Culture=neutral, PublicKeyToken=null]]
+public class AppSettings : System.IEquatable`1[[uWidgets.Core.Models.Settings.AppSettings, uWidgets.Core, Version=0.5.0.0, Culture=neutral, PublicKeyToken=null]]
 ```
 
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [AppSettings](./uwidgets.core.models.settings.appsettings)<br>
@@ -33,6 +33,16 @@ public Theme Theme { get; set; }
 #### Property Value
 
 [Theme](./uwidgets.core.models.settings.theme)<br>
+
+### **Templates**
+
+```csharp
+public Theme[] Templates { get; set; }
+```
+
+#### Property Value
+
+[Theme[]](./uwidgets.core.models.settings.theme)<br>
 
 ### **Layout**
 
@@ -86,17 +96,19 @@ public string IgnoreUpdate { get; set; }
 
 ## Constructors
 
-### **AppSettings(Theme, Layout, Dimensions, Region, Boolean, String)**
+### **AppSettings(Theme, Theme[], Layout, Dimensions, Region, Boolean, String)**
 
 Application settings, stored in `appsettings.json`.
 
 ```csharp
-public AppSettings(Theme Theme, Layout Layout, Dimensions Dimensions, Region Region, bool RunOnStartup, string IgnoreUpdate)
+public AppSettings(Theme Theme, Theme[] Templates, Layout Layout, Dimensions Dimensions, Region Region, bool RunOnStartup, string IgnoreUpdate)
 ```
 
 #### Parameters
 
 `Theme` [Theme](./uwidgets.core.models.settings.theme)<br>
+
+`Templates` [Theme[]](./uwidgets.core.models.settings.theme)<br>
 
 `Layout` [Layout](./uwidgets.core.models.settings.layout)<br>
 
@@ -192,15 +204,17 @@ public AppSettings <Clone>$()
 
 [AppSettings](./uwidgets.core.models.settings.appsettings)<br>
 
-### **Deconstruct(Theme&, Layout&, Dimensions&, Region&, Boolean&, String&)**
+### **Deconstruct(Theme&, Theme[]&, Layout&, Dimensions&, Region&, Boolean&, String&)**
 
 ```csharp
-public void Deconstruct(Theme& Theme, Layout& Layout, Dimensions& Dimensions, Region& Region, Boolean& RunOnStartup, String& IgnoreUpdate)
+public void Deconstruct(Theme& Theme, Theme[]& Templates, Layout& Layout, Dimensions& Dimensions, Region& Region, Boolean& RunOnStartup, String& IgnoreUpdate)
 ```
 
 #### Parameters
 
 `Theme` [Theme&](./uwidgets.core.models.settings.theme&)<br>
+
+`Templates` [Theme[]&](./uwidgets.core.models.settings.theme&)<br>
 
 `Layout` [Layout&](./uwidgets.core.models.settings.layout&)<br>
 

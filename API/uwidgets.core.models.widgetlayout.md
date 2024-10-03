@@ -5,7 +5,7 @@ Namespace: uWidgets.Core.Models
 Layout of a single widget, stored in `layout.json`.
 
 ```csharp
-public class WidgetLayout : System.IEquatable`1[[uWidgets.Core.Models.WidgetLayout, uWidgets.Core, Version=0.4.0.0, Culture=neutral, PublicKeyToken=null]]
+public class WidgetLayout : System.IEquatable`1[[uWidgets.Core.Models.WidgetLayout, uWidgets.Core, Version=0.5.0.0, Culture=neutral, PublicKeyToken=null]]
 ```
 
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [WidgetLayout](./uwidgets.core.models.widgetlayout)<br>

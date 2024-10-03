@@ -5,7 +5,7 @@ Namespace: uWidgets.Core.Models.Settings
 Widget sizing and positioning settings.
 
 ```csharp
-public class Layout : System.IEquatable`1[[uWidgets.Core.Models.Settings.Layout, uWidgets.Core, Version=0.4.0.0, Culture=neutral, PublicKeyToken=null]]
+public class Layout : System.IEquatable`1[[uWidgets.Core.Models.Settings.Layout, uWidgets.Core, Version=0.5.0.0, Culture=neutral, PublicKeyToken=null]]
 ```
 
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Layout](./uwidgets.core.models.settings.layout)<br>

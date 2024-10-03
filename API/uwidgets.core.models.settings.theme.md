@@ -5,7 +5,7 @@ Namespace: uWidgets.Core.Models.Settings
 Application theme settings.
 
 ```csharp
-public class Theme : System.IEquatable`1[[uWidgets.Core.Models.Settings.Theme, uWidgets.Core, Version=0.4.0.0, Culture=neutral, PublicKeyToken=null]]
+public class Theme : System.IEquatable`1[[uWidgets.Core.Models.Settings.Theme, uWidgets.Core, Version=0.5.0.0, Culture=neutral, PublicKeyToken=null]]
 ```
 
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Theme](./uwidgets.core.models.settings.theme)<br>
@@ -51,18 +51,6 @@ public string AccentColor { get; set; }
 #### Property Value
 
 [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
-
-### **Transparency**
-
-Should the application use transparency effects
-
-```csharp
-public bool Transparency { get; set; }
-```
-
-#### Property Value
-
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
 
 ### **OpacityLevel**
 
@@ -114,12 +102,12 @@ public string FontFamily { get; set; }
 
 ## Constructors
 
-### **Theme(Nullable&lt;Boolean&gt;, String, Boolean, Double, Boolean, Boolean, String)**
+### **Theme(Nullable&lt;Boolean&gt;, String, Double, Boolean, Boolean, String)**
 
 Application theme settings.
 
 ```csharp
-public Theme(Nullable<bool> DarkMode, string AccentColor, bool Transparency, double OpacityLevel, bool Monochrome, bool UseNativeFrame, string FontFamily)
+public Theme(Nullable<bool> DarkMode, string AccentColor, double OpacityLevel, bool Monochrome, bool UseNativeFrame, string FontFamily)
 ```
 
 #### Parameters
@@ -133,9 +121,6 @@ Should the application use the dark mode
 Accent color in HEX format
 
 `null` to use system accent color
-
-`Transparency` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
-Should the application use transparency effects
 
 `OpacityLevel` [Double](https://docs.microsoft.com/en-us/dotnet/api/system.double)<br>
 Widget's background opacity level
@@ -233,10 +218,10 @@ public Theme <Clone>$()
 
 [Theme](./uwidgets.core.models.settings.theme)<br>
 
-### **Deconstruct(Nullable`1&, String&, Boolean&, Double&, Boolean&, Boolean&, String&)**
+### **Deconstruct(Nullable`1&, String&, Double&, Boolean&, Boolean&, String&)**
 
 ```csharp
-public void Deconstruct(Nullable`1& DarkMode, String& AccentColor, Boolean& Transparency, Double& OpacityLevel, Boolean& Monochrome, Boolean& UseNativeFrame, String& FontFamily)
+public void Deconstruct(Nullable`1& DarkMode, String& AccentColor, Double& OpacityLevel, Boolean& Monochrome, Boolean& UseNativeFrame, String& FontFamily)
 ```
 
 #### Parameters
@@ -244,8 +229,6 @@ public void Deconstruct(Nullable`1& DarkMode, String& AccentColor, Boolean& Tran
 `DarkMode` [Nullable`1&](https://docs.microsoft.com/en-us/dotnet/api/system.nullable-1&)<br>
 
 `AccentColor` [String&](https://docs.microsoft.com/en-us/dotnet/api/system.string&)<br>
-
-`Transparency` [Boolean&](https://docs.microsoft.com/en-us/dotnet/api/system.boolean&)<br>
 
 `OpacityLevel` [Double&](https://docs.microsoft.com/en-us/dotnet/api/system.double&)<br>
 

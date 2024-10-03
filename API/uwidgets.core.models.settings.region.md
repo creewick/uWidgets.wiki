@@ -5,7 +5,7 @@ Namespace: uWidgets.Core.Models.Settings
 Region settings.
 
 ```csharp
-public class Region : System.IEquatable`1[[uWidgets.Core.Models.Settings.Region, uWidgets.Core, Version=0.4.0.0, Culture=neutral, PublicKeyToken=null]]
+public class Region : System.IEquatable`1[[uWidgets.Core.Models.Settings.Region, uWidgets.Core, Version=0.5.0.0, Culture=neutral, PublicKeyToken=null]]
 ```
 
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Region](./uwidgets.core.models.settings.region)<br>

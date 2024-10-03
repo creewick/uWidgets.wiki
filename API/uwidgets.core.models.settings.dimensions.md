@@ -5,7 +5,7 @@ Namespace: uWidgets.Core.Models.Settings
 Dimensions of a widget.
 
 ```csharp
-public class Dimensions : System.IEquatable`1[[uWidgets.Core.Models.Settings.Dimensions, uWidgets.Core, Version=0.4.0.0, Culture=neutral, PublicKeyToken=null]]
+public class Dimensions : System.IEquatable`1[[uWidgets.Core.Models.Settings.Dimensions, uWidgets.Core, Version=0.5.0.0, Culture=neutral, PublicKeyToken=null]]
 ```
 
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Dimensions](./uwidgets.core.models.settings.dimensions)<br>

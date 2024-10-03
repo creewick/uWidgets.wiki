@@ -5,7 +5,7 @@ Namespace: uWidgets.Core.Models
 Represents the information of an assembly.
 
 ```csharp
-public class AssemblyInfo : System.IEquatable`1[[uWidgets.Core.Models.AssemblyInfo, uWidgets.Core, Version=0.4.0.0, Culture=neutral, PublicKeyToken=null]]
+public class AssemblyInfo : System.IEquatable`1[[uWidgets.Core.Models.AssemblyInfo, uWidgets.Core, Version=0.5.0.0, Culture=neutral, PublicKeyToken=null]]
 ```
 
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [AssemblyInfo](./uwidgets.core.models.assemblyinfo)<br>

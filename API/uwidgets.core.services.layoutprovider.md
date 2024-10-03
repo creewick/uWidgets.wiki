@@ -3,7 +3,7 @@
 Namespace: uWidgets.Core.Services
 
 ```csharp
-public class LayoutProvider : JsonParser`1, uWidgets.Core.Interfaces.IDataProvider`1[[System.Collections.Generic.List`1[[uWidgets.Core.Models.WidgetLayout, uWidgets.Core, Version=0.4.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], uWidgets.Core.Interfaces.ILayoutProvider
+public class LayoutProvider : JsonParser`1, uWidgets.Core.Interfaces.IDataProvider`1[[System.Collections.Generic.List`1[[uWidgets.Core.Models.WidgetLayout, uWidgets.Core, Version=0.5.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], uWidgets.Core.Interfaces.ILayoutProvider
 ```
 
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [JsonParser&lt;List&lt;WidgetLayout&gt;&gt;](./uwidgets.core.services.jsonparser-1) → [LayoutProvider](./uwidgets.core.services.layoutprovider)<br>
